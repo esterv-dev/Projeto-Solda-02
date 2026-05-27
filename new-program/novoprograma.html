@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Novo Programa</title>
+
+  <link rel="stylesheet" href="./novoPrograma.css">
+
+  <!-- THREE JS -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+</head>
+
+<body>
+
+  <div class="login-container">
+
+    <!-- ================= PAINEL ESQUERDO ================= -->
+    <div class="painel">
+
+      <div class="titulo-area">
+        <h2>Novo Programa</h2>
+        <p>Sistema de Soldagem Industrial</p>
+      </div>
+
+      <!-- INPUTS -->
+      <div class="input-group">
+        <label>Nome do Programa</label>
+        <input type="text" id="nomePrograma" placeholder="Ex: Solda Tubo A">
+      </div>
+
+      <div class="input-group">
+        <label>Material</label>
+        <input type="text" id="material" placeholder="Ex: Aço Carbono">
+      </div>
+
+      <div class="input-group">
+        <label>Tempo de Solda</label>
+        <input type="number" id="tempo" placeholder="0">
+      </div>
+
+      <!-- ================= CONTROLES ================= -->
+      <div class="controle-box">
+
+        <h3>Controle da Máquina</h3>
+
+        <div class="controle-eixos">
+
+          <!-- X -->
+          <div class="eixo">
+            <span class="nome-eixo">X</span>
+
+            <button id="maisX">+</button>
+
+            <span id="valorX">0</span>
+
+            <button id="menosX">−</button>
+          </div>
+
+          <!-- Y -->
+          <div class="eixo">
+            <span class="nome-eixo">Y</span>
+
+            <button id="maisY">+</button>
+
+            <span id="valorY">0</span>
+
+            <button id="menosY">−</button>
+          </div>
+
+          <!-- Z -->
+          <div class="eixo">
+            <span class="nome-eixo">Z</span>
+
+            <button id="maisZ">+</button>
+
+            <span id="valorZ">0</span>
+
+            <button id="menosZ">−</button>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- ================= POSIÇÃO ================= -->
+      <div class="posicao-atual">
+
+        <span class="texto-posicao">
+          POSIÇÃO ATUAL
+        </span>
+
+        <span id="posicaoAtual">
+          X:0 | Y:0 | Z:0
+        </span>
+
+      </div>
+
+      <!-- ================= BOTÕES ================= -->
+      <div class="botoes-area">
+
+        <button id="btnSalvarPonto">
+          Salvar Ponto
+        </button>
+
+        <button id="btnSalvar">
+          Salvar Programa
+        </button>
+
+      </div>
+
+      <!-- ================= LISTA ================= -->
+      <div class="lista-box">
+
+        <h3>Pontos Salvos</h3>
+
+        <ul id="listaPontos"></ul>
+
+      </div>
+
+      <!-- ================= VOLTAR ================= -->
+      <button class="btn-voltar"
+        onclick="window.location.href='../solda-system/index.html'">
+
+        ←
+
+      </button>
+
+    </div>
+
+    <!-- ================= ÁREA 3D ================= -->
+    <div class="area3d">
+
+      <div class="topbar">
+
+        <div>
+          <h3>Simulação 3D</h3>
+          <p>Máquina de Solda Industrial</p>
+        </div>
+
+      </div>
+
+      <!-- THREE JS -->
+      <div id="scene3d"></div>
+
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script type="module" src="./novoPrograma.js"></script>
+
+</body>
+
+</html>
